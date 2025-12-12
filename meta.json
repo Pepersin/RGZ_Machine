@@ -1,0 +1,21 @@
+{
+  "mean": -39.73320770263672,
+  "std": 14.462316513061523,
+  "classes": [
+    "blues",
+    "classical",
+    "country",
+    "disco",
+    "hiphop",
+    "jazz",
+    "metal",
+    "pop",
+    "reggae",
+    "rock"
+  ],
+  "sr": 22050,
+  "seg_dur": 3.0,
+  "n_mels": 128,
+  "n_fft": 2048,
+  "hop_length": 512
+}
